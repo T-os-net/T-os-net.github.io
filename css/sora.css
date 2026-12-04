@@ -298,6 +298,7 @@ details p { padding: 0 22px 20px; color: var(--ink-2); }
 .qr { display: none; font-size: .78rem; color: var(--ink-2); }
 .qr img { padding: 7px; background: #fff; border-radius: 12px; box-shadow: 0 0 0 2px var(--ink); image-rendering: pixelated; margin-bottom: 6px; }
 @media (hover: hover) and (min-width: 900px) { .qr { display: block; } }
+@media (hover: hover) and (min-width: 900px) { .qr-hero { display: flex; align-items: center; gap: 14px; margin-top: 18px; text-align: left; } .qr-hero img { margin-bottom: 0; } }
 
 /* ───── foot ───── */
 .foot { padding: 44px var(--pad) 36px; text-align: center; display: grid; gap: 14px; background: var(--ink); color: rgba(255, 255, 255, .85); }
