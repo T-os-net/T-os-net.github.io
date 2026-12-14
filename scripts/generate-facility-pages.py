@@ -27,7 +27,7 @@ import sys
 APP_STORE_ID = "6762373565"
 APP_STORE_URL = f"https://apps.apple.com/jp/app/id{APP_STORE_ID}?pt=128792125&ct=score26_website&mt=8"
 SITE_ORIGIN = "https://tosnet-studio.com"
-OGP_IMAGE = f"{SITE_ORIGIN}/images/ogp.png"
+OGP_IMAGE = f"{SITE_ORIGIN}/images/ogp-20261215.png"
 
 # 新しい公開ページを追加するときは、sitemap.xmlと同じ変更でここへ登録する。
 STATIC_SITEMAP_PATHS = ("/", "/f/", "/news.html")
