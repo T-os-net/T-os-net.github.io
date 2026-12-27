@@ -50,9 +50,9 @@
     // 実画像をそのまま拡大する。作り物のスコアや現在の予報は表示しない。
     const dialog = one('.viewer');
     if (typeof dialog.showModal === 'function') {
-      const shots = ['01-list-143', '02-precautions-143', '03-free-filter-143', '05-plan-143', '06-weekly-143'];
+      const shots = ['01-list-144', '02-precautions-144', '03-free-filter-144', '05-plan-144', '06-weekly-144'];
       const labels = ['候補を比べる', '理由と持ち物', '入場無料で探す', '訪問予定', 'Premiumの週間予報'];
-      const notes = ["1.4.3のFreeの一覧画面です。2026年12月7日、シミュレータで撮影。", "1.4.3のFreeの施設詳細画面です。2026年12月7日、シミュレータで撮影。", "1.4.3のFreeの絞り込み画面です。2026年12月7日、シミュレータで撮影。", "1.4.3のFreeの訪問予定画面です。2026年12月7日、シミュレータで撮影。", "1.4.3のPremium画面です。FUJIなごや科学館の週間予報を表示しています。2026年12月7日、シミュレータで撮影。"];
+      const notes = ["1.4.4のFreeの一覧画面です。2026年12月27日、シミュレータで撮影。", "1.4.4のFreeの施設詳細画面です。2026年12月27日、シミュレータで撮影。", "1.4.4のFreeの絞り込み画面です。2026年12月27日、シミュレータで撮影。", "1.4.4のFreeの訪問予定画面です。2026年12月27日、シミュレータで撮影。", "1.4.4のPremium画面です。FUJIなごや科学館の週間予報を表示しています。2026年12月27日、シミュレータで撮影。"];
       const image = one('.viewer-image');
       const title = one('#viewer-title');
       const status = one('.viewer-status');
