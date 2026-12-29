@@ -30,7 +30,8 @@ SITE_ORIGIN = "https://tosnet-studio.com"
 OGP_IMAGE = f"{SITE_ORIGIN}/images/ogp-20261215.png"
 
 # 新しい公開ページを追加するときは、sitemap.xmlと同じ変更でここへ登録する。
-STATIC_SITEMAP_PATHS = ("/", "/f/", "/news.html")
+STATIC_SITEMAP_PATHS = ("/", "/f/", "/news.html",
+                        "/suizokukan/support.html", "/suizokukan/privacy.html", "/suizokukan/legal.html")
 
 REQUIRED_KEYS = ("id", "name", "address", "facilityType", "category", "admissionFee", "isActive")
 
